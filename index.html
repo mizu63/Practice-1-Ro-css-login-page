@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <style>
+        .mizu {
+            background-color: darkslategray;
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            width: 200px;
+            margin: 0 auto;
+           
+            padding: 5px;
+            background-color: darkslategray;
+            box-shadow: 5px 5px 10px gray;
+            border-top-left-radius: 30%;
+            padding-bottom: 6px;
+        }
+
+        form h1 {
+            font-size: 24px;
+            color: floralwhite;
+            text-align: center;
+        }
+
+        label {
+            color: gainsboro;
+        }
+
+        button {
+            border: 1px solid green;
+            padding: 5px;
+            font-size: 12px;
+            font-weight: 600;
+            width: fit-content;
+            text-align: center;
+            margin: 0 auto;
+            border-radius: 5px;
+
+        }
+
+        button:hover {
+            background-color: darkgreen;
+            color: beige;
+        }
+        form input{
+            background-color: dimgrey;
+            border: 1px solid grey;
+            color: aliceblue;
+            border-radius: 3px;
+        }
+        form input:hover{
+            background-color: darkgreen;
+            color: beige;
+        }
+        ::placeholder{
+            color: antiquewhite;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <div class="mizu">
+            <form>
+                <h1>Login</h1>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your Name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Your Email">
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Your Password">
+                <button>Login</button>
+            </form>
+        </div>
+    </section>
+</body>
+
+</html>
